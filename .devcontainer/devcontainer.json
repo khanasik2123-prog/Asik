@@ -1,0 +1,13 @@
+{
+  "name": "ChartSense Pro",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "ChartSense Pro App",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "postCreateCommand": "npm install",
+  "postStartCommand": "echo 'Run npm run dev (make sure GEMINI_API_KEY is set in Codespaces secrets)'"
+}

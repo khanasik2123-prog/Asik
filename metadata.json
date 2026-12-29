@@ -1,0 +1,6 @@
+{
+  "name": "ChartSense Pro",
+  "description": "আইফোন এক্স (iOS 16) ও ডেস্কটপের জন্য এআই ট্রেডিং বিশ্লেষণ বট — চার্ট ছবি, ক্যামেরা ও লাইভ স্ক্রিন শেয়ার অ্যানালাইসিস, লাইভ মার্কেট নিউজ ও রিস্ক ক্যালকুলেটর।",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
